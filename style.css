@@ -1,0 +1,22 @@
+.ball{
+    height : 70px;
+    width : 70px;
+    background-color: rgb(6, 60, 107);
+    border-radius: 50%;
+    /* animation-fill-mode: alternate forwards; */
+    animation: animation 2s infinite linear ;
+    animation-direction: alternate;
+    
+
+
+}
+@keyframes animation{
+    0%{
+        transform: translateY(0px);
+        
+        
+    }
+    100%{
+        transform: translateY(625px);
+    }
+    }
